@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>BrotherQl</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsAotCompatible>true</IsAotCompatible>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>BrotherQl.Net</PackageId>
+    <Authors>mixmix99</Authors>
+    <Description>Prints labels on Brother QL-1100 series printers (QL-1110NWB) over the network, without a driver: raster print jobs over TCP, printer state and loaded roll over SNMP.</Description>
+    <PackageTags>brother;ql-1110nwb;ql-1100;label;labelprinter;printer;raster;snmp</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/mixmix99/brother-ql-net</PackageProjectUrl>
+    <PackageReleaseNotes>https://github.com/mixmix99/brother-ql-net/blob/main/CHANGELOG.md</PackageReleaseNotes>
+    <RepositoryUrl>https://github.com/mixmix99/brother-ql-net</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <!-- GitHub Packages has no symbol server, so the symbols are inside the DLL. -->
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="BrotherQl.Net.Tests" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" Visible="false" />
+  </ItemGroup>
+
+</Project>
