@@ -33,6 +33,7 @@ namespace BrotherQl
 		/// </summary>
 		public static IReadOnlyList<LabelRoll> Supported { get; } =
 		[
+			new(MediaType.Endless, WidthMm: 12, LeftMarginPins: 1116, PrintablePins: 106, RightMarginPins: 74),
 			new(MediaType.Endless, WidthMm: 29, LeftMarginPins: 940, PrintablePins: 306, RightMarginPins: 50),
 			new(MediaType.Endless, WidthMm: 38, LeftMarginPins: 827, PrintablePins: 413, RightMarginPins: 56)
 		];

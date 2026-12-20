@@ -15,6 +15,7 @@ namespace BrotherQl.Tests
 		/// Ensures only supported rolls are found.
 		/// </summary>
 		[Theory]
+		[InlineData(MediaType.Endless, 12, 106)]
 		[InlineData(MediaType.Endless, 29, 306)]
 		[InlineData(MediaType.Endless, 38, 413)]
 		[InlineData(MediaType.Endless, 62, null)]

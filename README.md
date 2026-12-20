@@ -46,6 +46,7 @@ Good to know:
 
 | Roll | Height of the image | Blank tape at both ends |
 | --- | --- | --- |
+| 12 mm endless | 106 dots (9 mm) | 3 mm |
 | 29 mm endless | 306 dots (25.9 mm) | 3 mm |
 | 38 mm endless | 413 dots (35 mm) | 3 mm |
 

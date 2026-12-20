@@ -161,6 +161,7 @@ namespace BrotherQl.Tests
 		/// Ensures a black label covers exactly the print area: behind the right margin, as lines are sent from the last pin on.
 		/// </summary>
 		[Theory]
+		[InlineData(12, 74, 106)]
 		[InlineData(29, 50, 306)]
 		[InlineData(38, 56, 413)]
 		public void Encode_PinPositions(int widthMm, int firstBit, int bitCount)
@@ -179,6 +180,7 @@ namespace BrotherQl.Tests
 		/// Prints an "F" on virtual paper and ensures that turning the paper gives the label back, while its mirror image never appears.
 		/// </summary>
 		[Theory]
+		[InlineData(12)]
 		[InlineData(29)]
 		[InlineData(38)]
 		public void Encode_Text_IsReadableAndNotMirrored(int widthMm)
